@@ -1,0 +1,9 @@
+numpy
+pandas
+pyserial
+pynput
+lightgbm
+scikit-learn
+matplotlib
+seaborn
+jupyter
